@@ -1,8 +1,8 @@
-#!name = CMCC AdBlock
-#!desc = Block China Mobile splash ad config and ad images
+#!name = 中国移动去广告
+#!desc = 去除中国移动开屏广告配置与广告图片
 #!author = GitJuZi
-#!category = AdBlock
-#!tag = CMCC
+#!category = 去广告
+#!tag = 中国移动
 
 [Rewrite]
 ^https?:\/\/client\.app\.coc\.10086\.cn\/biz-orange\/DN\/init\/startInit reject-dict

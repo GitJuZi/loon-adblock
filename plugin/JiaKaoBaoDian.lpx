@@ -1,8 +1,8 @@
-#!name = JiaKaoBaoDian AdBlock
-#!desc = Block JiaKaoBaoDian splash, banner, popup and feed ads
+#!name = 驾考宝典去广告
+#!desc = 去除驾考宝典开屏、横幅、弹窗与信息流广告
 #!author = GitJuZi
-#!category = AdBlock
-#!tag = JiaKaoBaoDian
+#!category = 去广告
+#!tag = 驾考宝典
 
 [Rule]
 DOMAIN-SUFFIX,scs.kakamobi.cn,REJECT
