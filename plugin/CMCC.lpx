@@ -1,0 +1,12 @@
+#!name = CMCC AdBlock
+#!desc = Block China Mobile splash ad config and ad images
+#!author = GitJuZi
+#!category = AdBlock
+#!tag = CMCC
+
+[Rewrite]
+^https?:\/\/client\.app\.coc\.10086\.cn\/biz-orange\/DN\/init\/startInit reject-dict
+^https?:\/\/res\.app\.coc\.10086\.cn\/qwhdcdn_cmcc-cs_cn\/prd-mgcenter\/ reject-200
+
+[MitM]
+hostname = client.app.coc.10086.cn, res.app.coc.10086.cn
