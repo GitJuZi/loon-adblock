@@ -1,0 +1,27 @@
+#!name = JiaKaoBaoDian AdBlock
+#!desc = Block JiaKaoBaoDian splash, banner, popup and feed ads
+#!author = GitJuZi
+#!category = AdBlock
+#!tag = JiaKaoBaoDian
+
+[Rule]
+DOMAIN-SUFFIX,scs.kakamobi.cn,REJECT
+DOMAIN-SUFFIX,cheyouquan.kakamobi.com,REJECT
+DOMAIN-SUFFIX,swallow.kakamobi.cn,REJECT
+DOMAIN-SUFFIX,monkey.kakamobi.cn,REJECT
+DOMAIN-SUFFIX,jiaxiao-awd.kakamobi.cn,REJECT
+DOMAIN-SUFFIX,mcbd.maiche.com,REJECT
+DOMAIN-SUFFIX,jiakao-misc.kakamobi.cn,REJECT
+DOMAIN-SUFFIX,squirrel.kakamobi.cn,REJECT
+DOMAIN-SUFFIX,laofuzi.kakamobi.com,REJECT
+DOMAIN-SUFFIX,url.mucang.cn,REJECT
+DOMAIN-SUFFIX,789.kakamobi.cn,REJECT
+DOMAIN-SUFFIX,smart.789.image.mucang.cn,REJECT
+
+[Rewrite]
+^https?:\/\/jiaxiao-awd\.kakamobi\.cn\/api\/h5\/v\d\/splash\/ reject
+^https?:\/\/.+\.kakamobi\.cn\/api\/open\/v\d\/advert reject
+^https?:\/\/.+\.kakamobi\.com\/api\/open\/v\d\/advert reject
+
+[MitM]
+hostname = jiaxiao-awd.kakamobi.cn, cheyouquan.kakamobi.com, swallow.kakamobi.cn, monkey.kakamobi.cn, mcbd.maiche.com, jiakao-misc.kakamobi.cn, squirrel.kakamobi.cn, scs.kakamobi.cn, laofuzi.kakamobi.com, 789.kakamobi.cn, smart.789.image.mucang.cn
