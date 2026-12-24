@@ -7,6 +7,7 @@ Personal Loon ad-blocking plugins, one per app. More will be added over time.
 | App | Plugin | Install URL |
 | --- | --- | --- |
 | China Mobile | CMCC.lpx | https://raw.githubusercontent.com/GitJuZi/loon-adblock/main/plugin/CMCC.lpx |
+| JiaKaoBaoDian | JiaKaoBaoDian.lpx | https://raw.githubusercontent.com/GitJuZi/loon-adblock/main/plugin/JiaKaoBaoDian.lpx |
 
 ## Notes
 
