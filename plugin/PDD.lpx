@@ -1,0 +1,11 @@
+#!name = 拼多多去广告
+#!desc = 去除拼多多开屏广告
+#!author = GitJuZi
+#!category = 去广告
+#!tag = 拼多多
+
+[Rewrite]
+^https?:\/\/api\.(pinduoduo|yangkeduo)\.com\/api\/cappuccino\/splash reject
+
+[MitM]
+hostname = api.pinduoduo.com, api.yangkeduo.com
