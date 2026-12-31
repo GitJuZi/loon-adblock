@@ -9,7 +9,6 @@
 | 中国移动 | CMCC.lpx | https://raw.githubusercontent.com/GitJuZi/loon-adblock/main/plugin/CMCC.lpx |
 | 驾考宝典 | JiaKaoBaoDian.lpx | https://raw.githubusercontent.com/GitJuZi/loon-adblock/main/plugin/JiaKaoBaoDian.lpx |
 | 京东 | JD.lpx | https://raw.githubusercontent.com/GitJuZi/loon-adblock/main/plugin/JD.lpx |
-| 淘宝 | Taobao.lpx | https://raw.githubusercontent.com/GitJuZi/loon-adblock/main/plugin/Taobao.lpx |
 | 拼多多 | PDD.lpx | https://raw.githubusercontent.com/GitJuZi/loon-adblock/main/plugin/PDD.lpx |
 
 ## 说明
