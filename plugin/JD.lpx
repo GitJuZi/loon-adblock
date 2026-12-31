@@ -1,5 +1,5 @@
 #!name = 京东去广告
-#!desc = 拦截京东开屏广告接口（functionId=start，含请求体形式）
+#!desc = 拦截京东开屏广告接口与开屏素材预取
 #!author = Muse
 #!homepage = https://www.jd.com
 #!system = iOS,iPadOS
@@ -10,9 +10,10 @@
 
 [Rewrite]
 ^https:\/\/api\.m\.jd\.com\/client\.action\?functionId=start - reject-dict
+^https?:\/\/m\.360buyimg\.com\/mobilecms\/s\d+x\d+_ reject-200
 
 [Script]
 request if ${url} ~= /^https:\/\/api\.m\.jd\.com\/client\.action/ && ${request.method} == "POST" then script("https://raw.githubusercontent.com/GitJuZi/loon-adblock/main/script/JD.js") with tag="京东开屏拦截", timeout=10, requires_body=true
 
 [MitM]
-hostname = api.m.jd.com
+hostname = api.m.jd.com, m.360buyimg.com
