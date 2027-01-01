@@ -11,6 +11,7 @@
 | 京东 | JD.lpx | https://raw.githubusercontent.com/GitJuZi/loon-adblock/main/plugin/JD.lpx |
 | 淘宝 | Taobao.lpx | https://raw.githubusercontent.com/GitJuZi/loon-adblock/main/plugin/Taobao.lpx |
 | 拼多多 | PDD.lpx | https://raw.githubusercontent.com/GitJuZi/loon-adblock/main/plugin/PDD.lpx |
+| 美团外卖 | MeituanWaimai.lpx | https://raw.githubusercontent.com/GitJuZi/loon-adblock/main/plugin/MeituanWaimai.lpx |
 
 ## 说明
 
