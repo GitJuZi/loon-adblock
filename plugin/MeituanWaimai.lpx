@@ -1,0 +1,19 @@
+#!name = 美团外卖去广告
+#!desc = 去除美团外卖开屏广告（开屏接口 mock + 整屏素材图重定向）
+#!author = GitJuZi
+#!category = 去广告
+#!tag = 美团外卖
+
+[Rule]
+DOMAIN,shark-wm.meituan.com,REJECT
+DOMAIN,shark-wm.sankuai.com,REJECT
+
+[Rewrite]
+^https?:\/\/(p0|p1|p2|img)\.meituan\.net\/.*@1284w_1l 302 http://null.invalid/blank.png
+
+[Script]
+http-request ^https?:\/\/(wmapi|wmapi-mt|wmapi-sg|dpapi\.waimai|mt\.waimai|i\.waimai)\.meituan\.com\/(api|mtapi|sgapi|dp)?\/?v7\/(openscreen|startpicture)(\?|$) script-path=https://raw.githubusercontent.com/GitJuZi/loon-adblock/main/script/MeituanWaimai.js,tag=美团外卖开屏接口
+http-response ^https?:\/\/(wmapi|wmapi-mt|wmapi-sg|dpapi\.waimai|mt\.waimai|i\.waimai)\.meituan\.com\/(api|mtapi|sgapi|dp)?\/?v7\/loadInfo(\?|$) script-path=https://raw.githubusercontent.com/GitJuZi/loon-adblock/main/script/MeituanWaimai.js,requires-body=true,tag=美团外卖启动配置
+
+[MitM]
+hostname = wmapi.meituan.com, wmapi-mt.meituan.com, wmapi-sg.meituan.com, dpapi.waimai.meituan.com, mt.waimai.meituan.com, i.waimai.meituan.com, p0.meituan.net, p1.meituan.net, p2.meituan.net, img.meituan.net
